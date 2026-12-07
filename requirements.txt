@@ -1,0 +1,8 @@
+requests
+pynput
+mss
+numpy
+pillow
+psutil
+rapidocr
+onnxruntime

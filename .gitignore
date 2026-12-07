@@ -1,0 +1,13 @@
+# 개인 설정 (웹훅 주소가 들어있음 — 절대 올리지 마세요)
+merchant_alert_config.json
+
+# 실행 중 생기는 파일
+error.log
+shop_test.png
+shop_points_preview.png
+
+# 빌드 결과
+build/
+dist/
+*.spec
+__pycache__/
